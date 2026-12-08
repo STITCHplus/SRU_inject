@@ -2,7 +2,7 @@
 
 This repository has moved to Codeberg.
 
-<https://codeberg.org/KBNLresearch/SRU_inject>
+<https://codeberg.org/KBNLresearch/STITCHplus/src/branch/main/SRU_inject>
 
 ==
 Insert extra record information at request time, into SRU.
